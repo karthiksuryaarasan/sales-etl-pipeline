@@ -1,0 +1,6 @@
+order_id,order_date,product,category,quantity,price
+101,2026-01-01,Keyboard,Electronics,2,1200
+102,2026-01-01,Mouse,Electronics,1,600
+103,2026-01-02,Chair,Furniture,1,4500
+104,2026-01-02,Table,Furniture,,7000
+105,2026-01-03,Monitor,Electronics,1,15000
